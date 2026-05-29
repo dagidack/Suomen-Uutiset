@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Etusivu | Suomen Uutiset</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Siirry sisältöön</a>
+
+    <header class="bbc-header">
+      <div class="bbc-header__inner">
+        <a class="bbc-logo" href="#" id="logo-etusivu" aria-label="Etusivu, Suomen Uutiset">
+          <span class="bbc-logo__mark" aria-hidden="true">
+            <span class="bbc-logo__block">S</span>
+            <span class="bbc-logo__block">U</span>
+          </span>
+          <span class="bbc-logo__name">Suomen Uutiset</span>
+        </a>
+        <div class="bbc-header__meta">
+          <time class="bbc-clock" id="clock" datetime="" aria-live="polite">
+            <span class="bbc-clock__time" id="clock-time"></span>
+            <span class="bbc-clock__date" id="clock-date"></span>
+          </time>
+        </div>
+      </div>
+
+      <nav class="bbc-nav" aria-label="Päävalikko">
+        <div class="bbc-nav__inner">
+          <ul class="bbc-nav__list" id="nav-list"></ul>
+        </div>
+        <div class="bbc-region-panel" id="region-panel" hidden>
+          <div class="bbc-region-panel__inner">
+            <ul class="bbc-region-list" id="region-list-header" role="menu"></ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main" class="bbc-main">
+      <div class="bbc-main__inner">
+        <header class="bbc-page-header">
+          <h1 class="bbc-page-title" id="page-title">Etusivu</h1>
+        </header>
+
+        <div class="status" id="status" role="status">Ladataan uutisia…</div>
+        <ol class="bbc-stories" id="articles" hidden></ol>
+      </div>
+    </main>
+
+    <footer class="bbc-footer">
+      <div class="bbc-footer__inner">
+        <section class="bbc-footer__block" aria-labelledby="footer-areas-heading">
+          <h2 class="bbc-footer__heading" id="footer-areas-heading">Alueet</h2>
+          <ul class="bbc-footer__regions" id="region-list-footer"></ul>
+          <h2 class="bbc-footer__heading bbc-footer__heading--social" id="footer-social-heading">
+            Seuraa
+          </h2>
+          <ul class="bbc-footer__social" aria-labelledby="footer-social-heading">
+            <li>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"
+                >Facebook</a
+              >
+            </li>
+            <li>
+              <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer">Twitter</a>
+            </li>
+          </ul>
+          <ul class="bbc-footer__legal">
+            <li><a href="/tietosuoja.html">Tietosuojakäytäntö</a></li>
+            <li><a href="/yhteystiedot.html">Yhteystiedot</a></li>
+          </ul>
+        </section>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
